@@ -20,8 +20,10 @@ hl.on("hyprland.start", function()
     -- Apps pinned to their workspaces
     hl.exec_cmd(vars.terminal,   { workspace = 1 })
     hl.exec_cmd(vars.webBrowser, { workspace = 8 })
-    hl.exec_cmd(vars.whatsApp)
-    hl.exec_cmd(vars.music)
+    -- Both apps share one Chromium profile/singleton: launching them back to
+    -- back raced at login and the loser exited silently. Serialize via the
+    -- launcher, which waits for real readiness and logs every step.
+    hl.exec_cmd("~/.config/sh-scripts/chromium-apps-launch.sh")
 
     hl.exec_cmd("fcitx5 -d --disable=notificationitem")
 
