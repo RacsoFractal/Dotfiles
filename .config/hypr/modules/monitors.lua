@@ -7,12 +7,21 @@ hl.monitor({
     scale    = 1,
 })
 
--- Extend connected external monitors to the right of the laptop display
+-- Extend the personal Lenovo monitor to the right of the laptop display
 hl.monitor({
-    output   = "",
+    output   = "desc:Lenovo Group Limited LEN L171 V2VP155",
     mode     = "preferred",
     position = "auto-right",
     scale    = "auto",
+})
+
+-- Mirror projectors and all other external displays to the laptop screen
+hl.monitor({
+    output   = "",
+    mode     = "preferred",
+    position = "auto",
+    scale    = 1,
+    mirror   = vars.screen,
 })
 
 -- Old: monitor = $screen, addreserved, 0, 0, 52, 0
