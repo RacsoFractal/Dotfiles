@@ -7,13 +7,12 @@ hl.monitor({
     scale    = 1,
 })
 
--- Mirror any connected external screen (HDMI, DP, etc.) to the laptop display
+-- Extend connected external monitors to the right of the laptop display
 hl.monitor({
     output   = "",
     mode     = "preferred",
-    position = "auto",
-    scale    = 1,
-    mirror   = vars.screen,
+    position = "auto-right",
+    scale    = "auto",
 })
 
 -- Old: monitor = $screen, addreserved, 0, 0, 52, 0
