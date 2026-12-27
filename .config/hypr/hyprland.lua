@@ -8,6 +8,7 @@ package.path = table.concat({
 
 require("env")
 require("monitors")
+require("lenovo")
 require("autostart")
 require("binds")
 require("decoration")

@@ -1,0 +1,42 @@
+@import '/home/racso/.config/theme/colors-waybar.css';
+
+* {
+    font-family: "CodeNewRoman Nerd Font", "JetBrainsMono Nerd Font", monospace;
+    color: #ffffff;
+    background: transparent;
+}
+
+#workspaces button {
+    padding: 0px 4px;
+    border-radius: 8px 8px 0px 0px;
+}
+#workspaces button.active {
+    background-color: alpha(@background-active-icon, 0.5);
+    border-bottom: 2px solid @bottom-active-icon;
+}
+#workspaces button label {
+    font-size: 13px;
+    color: @unactive-icon;
+}
+#workspaces button.active label {
+    color: @active-icon;
+}
+
+#window {
+    color: @text-window;
+    padding: 0px 8px;
+    margin: 4px 0px;
+    border: 1px solid @border-window;
+    border-radius: 8px;
+    background-color: alpha(@background-window, 0.2);
+    font-size: 13px;
+}
+
+#clock {
+    color: @text-clock;
+    padding: 0px 8px;
+    margin: 4px 0px;
+    border: 1px solid @border-clock;
+    border-radius: 8px;
+    font-size: 13px;
+}

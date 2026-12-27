@@ -69,7 +69,7 @@ hl.window_rule({
     workspace = "10 silent",
 })
 
-hl.workspace_rule({ workspace = "1",  persistent = true }) -- Terminal
-hl.workspace_rule({ workspace = "8",  persistent = true }) -- Browser
-hl.workspace_rule({ workspace = "9",  persistent = true }) -- WhatsApp
-hl.workspace_rule({ workspace = "10", persistent = true }) -- Spotify
+hl.workspace_rule({ workspace = "1",  monitor = "eDP-1", persistent = true }) -- Terminal
+hl.workspace_rule({ workspace = "8",  monitor = "eDP-1", persistent = true }) -- Browser
+hl.workspace_rule({ workspace = "9",  monitor = "eDP-1", persistent = true }) -- WhatsApp
+hl.workspace_rule({ workspace = "10", monitor = "eDP-1", persistent = true }) -- Spotify
