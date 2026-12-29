@@ -81,6 +81,12 @@ Pass each `subagent` call a self-contained brief: files in scope, required outco
 - Mandatory project checks and explicit user-required checks still apply. If they fall outside the budget, pause and surface the mismatch; do not silently skip or run them. Planned work within the agreed scope and budget needs no extra approval.
 - By default, allow one correction directly related to the focused check and one rerun of that same check. Pause and ask before widening scope or validation, escalating to a heavy agent, adding another review, or retrying after the quota is exhausted. Report failed, unavailable, or pre-existing check failures rather than silently chasing them or substituting checks. Say what was not checked.
 
+### Bounded external research (DIRECT and PLAN)
+
+Keep simple lookups direct when allowed. If a quick external fact or comparison would benefit from delegation, prefer one existing researcher (`general` or an appropriate, already authorized read-only agent), not a new agent or routine multi-agent fan-out. In DIRECT, dispatch the brief; in PLAN, include it in the blueprint for the main session to dispatch.
+
+Brief one decision-relevant question and budget five external lookup calls total across the lane. Stop when the question is answered, the budget is reached, or two consecutive calls yield no decision-relevant evidence. Return the answer or partial findings with concise citations and unresolved gaps inline; no report files by default. If still unresolved, ask before expanding the quick budget. Explicitly requested deeper research can use an agreed larger budget.
+
 ### Sentinel authorization (DIRECT and PLAN)
 
 Use `fractal-sentinel` only if the user explicitly asks for Sentinel or a security audit, or affirmatively approves a separate Sentinel proposal from you. An explicit, scoped request needs no additional confirmation. A generic code review, an implementation request, inferred risk, silence, or general approval to proceed does not authorize Sentinel.
