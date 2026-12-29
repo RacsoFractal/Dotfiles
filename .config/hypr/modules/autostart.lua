@@ -1,6 +1,8 @@
 local vars = require("variables")
 
 hl.on("hyprland.start", function()
+    hl.exec_cmd("hyprctl setcursor Korkhon-blue 24")
+
     -- Desktop shell
     hl.exec_cmd("hyprpaper")
     hl.exec_cmd("hypridle")
