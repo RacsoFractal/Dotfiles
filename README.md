@@ -39,6 +39,8 @@ Other necessary things involved in the environment:
 - Necessary `icons` collection for the theme. (.config/icons/)
 - Necessary custom `shell scripts` for updating environments. (.config/sh-scripts/)
 
+Terminal font: `Noto Sans Mono at 14 pt`
+
 ---
 
 ## Installation
