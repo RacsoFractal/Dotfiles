@@ -26,6 +26,7 @@ All the elements this repo manages (that could be also considered as requisites)
 - `fuzzel` configuration to work as clipboard.
 - `starship` prompt.
 - `eww` custom widgets.
+- `loupe` image viewer (GNOME's default).
 
 Other necessary things involved in the environment:
 
